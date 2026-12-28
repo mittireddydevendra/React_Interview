@@ -1,0 +1,180 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 240px;
+  background: #172554;
+  color: white;
+  padding: 25px 15px;
+}
+
+.sidebar h2 {
+  margin-bottom: 35px;
+}
+
+.sidebar button {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 12px;
+  border: none;
+  border-radius: 6px;
+  background: #1e40af;
+  color: white;
+  cursor: pointer;
+  text-align: left;
+}
+
+.sidebar button:hover {
+  background: #2563eb;
+}
+
+.main-content {
+  flex: 1;
+  padding: 30px;
+  min-width: 0;
+}
+
+.page {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  min-height: 85vh;
+}
+
+.page h2 {
+  margin-bottom: 25px;
+  color: #172554;
+}
+
+.page button {
+  padding: 10px 20px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+.page button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.document-card {
+  padding: 15px;
+  margin: 15px 0;
+  background: #f1f5f9;
+  border-radius: 7px;
+  border: 1px solid #ddd;
+  overflow-wrap: anywhere;
+}
+
+.document-selection {
+  padding: 15px;
+  background: #f8fafc;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.document-selection label {
+  display: block;
+  margin: 10px 0;
+}
+
+.document-selection input {
+  margin-right: 10px;
+}
+
+.chat-messages {
+  height: 400px;
+  overflow-y: auto;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.message {
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+
+.message p {
+  margin-top: 10px;
+  white-space: pre-wrap;
+}
+
+.message.user {
+  background: #dbeafe;
+}
+
+.message.assistant {
+  background: #f1f5f9;
+}
+
+.chat-input {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 13px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  min-width: 0;
+}
+
+.chat-input button {
+  margin-top: 0;
+}
+
+.review-section {
+  margin-top: 15px;
+}
+
+.decision-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.decision-buttons button:last-child {
+  background: #dc2626;
+}
+
+@media (max-width: 700px) {
+  .app {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .sidebar button {
+    display: inline-block;
+    width: auto;
+    margin-right: 5px;
+  }
+
+  .main-content {
+    padding: 12px;
+  }
+}
